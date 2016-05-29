@@ -1,1 +1,1 @@
-Welcome to the uthcode wiki!
+# http://www.learntosolveit.com
