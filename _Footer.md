@@ -1,1 +1,1 @@
-# Visit [http://www.learntosolveit.com](http://www.learntosolveit.com)
+Senthil Kumaran <senthil@uthcode.com>
